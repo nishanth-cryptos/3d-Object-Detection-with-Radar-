@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+.venv/
+
+# Data (large radar .h5 files — exceed GitHub's 100MB limit)
+data/
+*.h5
+
+# Model checkpoints (large binary weights)
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Logs
+*.log
+training.log
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Editor / OS
+.idea/
+.vscode/
